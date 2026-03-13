@@ -1,0 +1,25 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Install Dependencies",
+			"type": "shell",
+			"command": "npm install --workspaces",
+			"group": "build"
+		},
+		{
+			"label": "Run Backend",
+			"type": "shell",
+			"command": "cd backend && npm run dev",
+			"isBackground": true,
+			"group": "none"
+		},
+		{
+			"label": "Run Backend",
+			"type": "shell",
+			"command": "cd backend; npm run dev",
+			"isBackground": true,
+			"group": "none"
+		}
+	]
+}
